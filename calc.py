@@ -1,5 +1,5 @@
 def sum_of_squares(n):
-    raise NotImplementedError
+    return sum([i * i for i in range(n + 1)])
 
 
 def report(n):
